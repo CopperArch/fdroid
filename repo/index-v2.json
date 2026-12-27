@@ -1,0 +1,206 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "CopperArch"
+    },
+    "description": {
+      "en-US": "Apps by CopperArch. Free to install for personal use. All rights reserved."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "cb5633af1b65e6f284d78a7aaef81783f7a284fe2e9ba26365473e1b1546afc9",
+        "size": 91180
+      }
+    },
+    "address": "https://copperarch.github.io/fdroid/repo",
+    "timestamp": 1798355278000,
+    "categories": {
+      "Navigation": {
+        "name": {
+          "en-US": "Navigation"
+        }
+      }
+    }
+  },
+  "packages": {
+    "uk.sealnav": {
+      "metadata": {
+        "added": 1798355270000,
+        "categories": [
+          "Navigation"
+        ],
+        "changelog": "https://github.com/CopperArch/PlugPilot-SatNav/releases",
+        "issueTracker": "https://github.com/CopperArch/PlugPilot-SatNav/issues",
+        "lastUpdated": 1798355270000,
+        "license": "LicenseRef-Proprietary",
+        "sourceCode": "https://github.com/CopperArch/PlugPilot-SatNav",
+        "featureGraphic": {
+          "en-GB": {
+            "name": "/uk.sealnav/en-GB/featureGraphic_LkpvTrgLwFCrHDgk4nl5FeAZCI3-2A9M1RiXHIL2eXU=.png",
+            "sha256": "2e4a6f4eb80bc050ab1c3824e2797915e019088dfed80f4cd518971c82f67975",
+            "size": 302624
+          },
+          "en-US": {
+            "name": "/uk.sealnav/en-US/featureGraphic_LkpvTrgLwFCrHDgk4nl5FeAZCI3-2A9M1RiXHIL2eXU=.png",
+            "sha256": "2e4a6f4eb80bc050ab1c3824e2797915e019088dfed80f4cd518971c82f67975",
+            "size": 302624
+          }
+        },
+        "screenshots": {
+          "phone": {
+            "en-GB": [
+              {
+                "name": "/uk.sealnav/en-GB/phoneScreenshots/phone-1-plan.png",
+                "sha256": "f1f3a886357f0b04b48fd6f8136a38ae7e98d438f46d178157e8ee94ab17112b",
+                "size": 685273
+              },
+              {
+                "name": "/uk.sealnav/en-GB/phoneScreenshots/phone-2-charger.png",
+                "sha256": "208a88b809c8d8b62269f839a51ffad2e68911617b5b15567d137b0475df6698",
+                "size": 632405
+              },
+              {
+                "name": "/uk.sealnav/en-GB/phoneScreenshots/phone-3-directions.png",
+                "sha256": "b8981911b8664ab83043b60d75d99569edaba8807bf3cab86bb64fd8bb69bd7e",
+                "size": 567461
+              },
+              {
+                "name": "/uk.sealnav/en-GB/phoneScreenshots/phone-4-night.png",
+                "sha256": "508bf3fef841104b4b62f2f7c4352e4287ed1633b15ec4c59cf2134ec1c12a8f",
+                "size": 567876
+              },
+              {
+                "name": "/uk.sealnav/en-GB/phoneScreenshots/phone-5-reports.png",
+                "sha256": "d8b0008842ffef09480287302aadb99b2892747fe5c200d27f067554f6bf7cc0",
+                "size": 579352
+              }
+            ],
+            "en-US": [
+              {
+                "name": "/uk.sealnav/en-US/phoneScreenshots/phone-1-plan.png",
+                "sha256": "f1f3a886357f0b04b48fd6f8136a38ae7e98d438f46d178157e8ee94ab17112b",
+                "size": 685273
+              },
+              {
+                "name": "/uk.sealnav/en-US/phoneScreenshots/phone-2-charger.png",
+                "sha256": "208a88b809c8d8b62269f839a51ffad2e68911617b5b15567d137b0475df6698",
+                "size": 632405
+              },
+              {
+                "name": "/uk.sealnav/en-US/phoneScreenshots/phone-3-directions.png",
+                "sha256": "b8981911b8664ab83043b60d75d99569edaba8807bf3cab86bb64fd8bb69bd7e",
+                "size": 567461
+              },
+              {
+                "name": "/uk.sealnav/en-US/phoneScreenshots/phone-4-night.png",
+                "sha256": "508bf3fef841104b4b62f2f7c4352e4287ed1633b15ec4c59cf2134ec1c12a8f",
+                "size": 567876
+              },
+              {
+                "name": "/uk.sealnav/en-US/phoneScreenshots/phone-5-reports.png",
+                "sha256": "d8b0008842ffef09480287302aadb99b2892747fe5c200d27f067554f6bf7cc0",
+                "size": 579352
+              }
+            ]
+          }
+        },
+        "authorName": "CopperArch",
+        "name": {
+          "en-US": "Plug Pilot SatNav"
+        },
+        "summary": {
+          "en-GB": "UK sat nav with smart EV charging stops, charger prices and camera alerts.",
+          "en-US": "UK sat nav with smart EV charging stops, charger prices and camera alerts."
+        },
+        "description": {
+          "en-GB": "Plug Pilot is a sat nav made for driving an electric car in the UK. Enter a destination and it plans the route, chooses where to charge and tells you how long to stay.\n\nCHARGING PLANNED FOR YOU\n• Picks rapid chargers along your route and shows your battery level at each stop\n• Tells you how long to charge, so you don't wait longer than you need to\n• Allows for speed, temperature, wind and hills\n• Learns from your own driving\n• Lets you choose preferred networks and how much battery to keep in reserve\n\nKNOW BEFORE YOU PLUG IN\nTap a charger to see its plug types and power. Where the network publishes it, you also see how many plugs are free, the price per kWh and the estimated cost to charge your car. Over 6,000 UK rapid charging sites are built in.\n\nCLEAR DIRECTIONS\n• Spoken turn-by-turn directions\n• 3D map with light and dark modes\n• Speed limits and your current speed\n• Speed camera warnings\n• Automatic rerouting if you miss a turn\n• Options to avoid tolls, motorways and ferries\n\nMARK WHAT YOU SEE\nMark police, a hazard, obstruction, stopped vehicle, crash, road closure or faulty charger with a couple of taps, and Plug Pilot warns other drivers nearby. Reports clear by themselves within 12 hours, or sooner when drivers say they have gone.\n\nON THE PHONE ONLY\nAndroid Auto only shows sat navs installed from Google Play, so this copy runs on the phone screen.\n\nPRIVATE\nNo account, no adverts and no tracking. Your saved places stay on your phone.\n\nGOOD TO KNOW\n• Battery planning covers 76 popular electric cars from 24 makers. If yours is missing, pick the closest match and the app learns from your driving.\n• Covers the UK. An internet connection is needed to plan routes and load new areas of the map.\n• Road closures cover motorways and major A roads in England, and need your own free National Highways key, which you add in Settings.\n• Live traffic needs your own TomTom key, also added in Settings.\n• Battery, cost and arrival figures are estimates. Charger status and prices come from the networks and can be out of date.\n• Speed limits and camera locations may be missing or wrong. Always follow road signs.\n\nPlug Pilot is an independent app. It is not made, endorsed or supported by any car maker. Car names are trademarks of their owners.\n\nMap data © OpenStreetMap contributors.\n\nNot open source: all rights reserved, for personal use only.",
+          "en-US": "Plug Pilot is a sat nav made for driving an electric car in the UK. Enter a destination and it plans the route, chooses where to charge and tells you how long to stay.\n\nCHARGING PLANNED FOR YOU\n• Picks rapid chargers along your route and shows your battery level at each stop\n• Tells you how long to charge, so you don't wait longer than you need to\n• Allows for speed, temperature, wind and hills\n• Learns from your own driving\n• Lets you choose preferred networks and how much battery to keep in reserve\n\nKNOW BEFORE YOU PLUG IN\nTap a charger to see its plug types and power. Where the network publishes it, you also see how many plugs are free, the price per kWh and the estimated cost to charge your car. Over 6,000 UK rapid charging sites are built in.\n\nCLEAR DIRECTIONS\n• Spoken turn-by-turn directions\n• 3D map with light and dark modes\n• Speed limits and your current speed\n• Speed camera warnings\n• Automatic rerouting if you miss a turn\n• Options to avoid tolls, motorways and ferries\n\nMARK WHAT YOU SEE\nMark police, a hazard, obstruction, stopped vehicle, crash, road closure or faulty charger with a couple of taps, and Plug Pilot warns other drivers nearby. Reports clear by themselves within 12 hours, or sooner when drivers say they have gone.\n\nON THE PHONE ONLY\nAndroid Auto only shows sat navs installed from Google Play, so this copy runs on the phone screen.\n\nPRIVATE\nNo account, no adverts and no tracking. Your saved places stay on your phone.\n\nGOOD TO KNOW\n• Battery planning covers 76 popular electric cars from 24 makers. If yours is missing, pick the closest match and the app learns from your driving.\n• Covers the UK. An internet connection is needed to plan routes and load new areas of the map.\n• Road closures cover motorways and major A roads in England, and need your own free National Highways key, which you add in Settings.\n• Live traffic needs your own TomTom key, also added in Settings.\n• Battery, cost and arrival figures are estimates. Charger status and prices come from the networks and can be out of date.\n• Speed limits and camera locations may be missing or wrong. Always follow road signs.\n\nPlug Pilot is an independent app. It is not made, endorsed or supported by any car maker. Car names are trademarks of their owners.\n\nMap data © OpenStreetMap contributors.\n\nNot open source: all rights reserved, for personal use only."
+        },
+        "icon": {
+          "en-GB": {
+            "name": "/uk.sealnav/en-GB/icon_qQYnksvPWyVjor0vcZRDxbykBZ-pWOADUbPuq40rTnQ=.png",
+            "sha256": "a9062792cbcf5b2563a2bd2f719443c5bca4059fa958e00351b3eeab8d2b4e74",
+            "size": 43430
+          },
+          "en-US": {
+            "name": "/uk.sealnav/en-US/icon_qQYnksvPWyVjor0vcZRDxbykBZ-pWOADUbPuq40rTnQ=.png",
+            "sha256": "a9062792cbcf5b2563a2bd2f719443c5bca4059fa958e00351b3eeab8d2b4e74",
+            "size": 43430
+          }
+        },
+        "preferredSigner": "2bf773ac987d2bd6e6dc48e479154cc6472b1a90f3f25aff1570a52096b7dd46"
+      },
+      "versions": {
+        "273dcda4fa249554ea5739412beddb38ea99618c2b66a365ffdffdfb5167f064": {
+          "added": 1798355270000,
+          "file": {
+            "name": "/uk.sealnav_120.apk",
+            "sha256": "273dcda4fa249554ea5739412beddb38ea99618c2b66a365ffdffdfb5167f064",
+            "size": 31990873
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "x86_64"
+            ],
+            "versionName": "1.2.0",
+            "versionCode": 120,
+            "features": [
+              {
+                "name": "android.hardware.vulkan.version"
+              }
+            ],
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "2bf773ac987d2bd6e6dc48e479154cc6472b1a90f3f25aff1570a52096b7dd46"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "androidx.car.app.NAVIGATION_TEMPLATES"
+              },
+              {
+                "name": "androidx.car.app.ACCESS_SURFACE"
+              },
+              {
+                "name": "com.google.android.gms.permission.CAR_FUEL"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "uk.sealnav.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

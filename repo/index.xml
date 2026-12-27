@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="CopperArch" pubkey="308204df308202c7a00302010202087a3eb77a400bc296300d06092a864886f70d01010c0500301d311b301906035504031312436f707065724172636820462d44726f69643020170d3236313232373037303734395a180f32303534303531343037303734395a301d311b301906035504031312436f707065724172636820462d44726f696430820222300d06092a864886f70d01010105000382020f003082020a0282020100b6633974fb4c54ab531675b3f4e01bbe3e69f5d2f03c94fb5cc2eb3983caa19773c69c104d37163646937dc0df896a984ac48d70a84e90998bba50c2bb8b67bc408ef3933278d950749da8e4b7bf82417a9452a726bc7eeacb372fb8016cbf7cc765cd1f72963fc70d723951e5e2ccec35b64e7cb45bff84b9fb35fd659a9e533cfd1b726a6cd267b445ad53bfbc2862ff2c60ec0c80eb03cbd28408803aa1531e86bc445b760b6714b119d74c51f24ed5c070064bb456ba34827d8e5e0613b24448ac17f1051144d2f66c46226d34518bae02d9b6c227c827b0d4befd04e8bcf15c4aad2ea6717a3d316425ff5ea0c2aef21e47e7dd22fac40334877b1cb58c748811b52c481d5c246cd4475a7712bc24c43708398fe66b38b79e04964865db3413ed5e6dfb6db21ff6f4d8b336bf464b75bcef0147044dcf5c0fc9cea5e924115aee447936b55b91e00505dabc337ff418b416afad55b3eb22c448a03017c231e1c52e6614bbd3380d5c189075223078d47f29f6d26b56969bda98086960579afd49f8e125d33fb953671472b75b84895b2846dfdf55c730a0a5c0938e78af194a4c07e83416f5e80fdad2982fd1510102c96f17ec493904f9097139f189988d690cd11140f90ffe7a4f796e72ec0ccfb9fd5fc3962726b7f3b6994d151153b6076601c1b32ee73edff04c5e82641f9d0ea3d00b01940847560f8c0a33e63b0203010001a321301f301d0603551d0e0416041453c56a224c6ad127b7635d70d4a1882b3634979c300d06092a864886f70d01010c050003820201007b5db2e1480f4aabfc40bdbe7a9ba9f1c62c9c64ad1de0e3adc19337719ce400d543e6d953f35850adc66aaa2d1482f84bdac9d520825bfddd31f0850e310c2fdce8f73a527d44fd32cf455d5acf9396a9ed5ec5ee99de36b42064ba18c1760069fd096da08e2981dda70374770c615368f12f91b1efd47e2607d58b574e7a004b0f1b0530bd434fd279684ea9d91c0a369963198108e385f3f9545cb4431d38a7952cde8b05b62ed9b92b81d9a6b446bb6ee7db3db9fce892763137c13184085e182fa64223198e025dffff964e9b3ee9f9d3013064cd4d544fe0ce52f1a8f68d3bea965c7dd8997fa1fa3b217b165e14ecb80e1679d22fbb6d6f115fa813c8429af6a6f2542d3c53a8cffe01ad4396cd3d70b98857a7248d99daa595831a2ca9c66c61e50050b82ff0d5326cc3b0355f524aab71f0de71978d5194066134bc715864b1943380dcf26b71e3115beabde4ed59ca039beaac5d0e294e80ff9ca25d613327551d3a7f80c28f67d1d79a94e2b30bae417744dde2736647c9e87ee867d234ba6e42d86a6fc7446291ab7f7f80c6e66ca0a04e58356042b3f57f79d3ed4d021eec651ba01fd6a9302c33ae7543ce5d504be264e1856eb211e5e6035cc19086b05eb9a4600af80d2fbce134d824daa44bda6313b6020a63cb7d60fd5c70a9a8688036ffe60c4ffbaa4a921d1fbe094f238c674885d921ddf11a06016a" timestamp="1798355278" url="https://copperarch.github.io/fdroid/repo" version="20002">
+		<description>Apps by CopperArch. Free to install for personal use. All rights reserved.</description>
+	</repo>
+	<application id="uk.sealnav">
+		<id>uk.sealnav</id>
+		<added>2026-12-27</added>
+		<lastupdated>2026-12-27</lastupdated>
+		<name>Plug Pilot SatNav</name>
+		<summary>UK sat nav with smart EV charging stops, charger prices and camera alerts.</summary>
+		<desc>Plug Pilot is a sat nav made for driving an electric car in the UK. Enter a destination and it plans the route, chooses where to charge and tells you how long to stay.
+
+CHARGING PLANNED FOR YOU
+• Picks rapid chargers along your route and shows your battery level at each stop
+• Tells you how long to charge, so you don't wait longer than you need to
+• Allows for speed, temperature, wind and hills
+• Learns from your own driving
+• Lets you choose preferred networks and how much battery to keep in reserve
+
+KNOW BEFORE YOU PLUG IN
+Tap a charger to see its plug types and power. Where the network publishes it, you also see how many plugs are free, the price per kWh and the estimated cost to charge your car. Over 6,000 UK rapid charging sites are built in.
+
+CLEAR DIRECTIONS
+• Spoken turn-by-turn directions
+• 3D map with light and dark modes
+• Speed limits and your current speed
+• Speed camera warnings
+• Automatic rerouting if you miss a turn
+• Options to avoid tolls, motorways and ferries
+
+MARK WHAT YOU SEE
+Mark police, a hazard, obstruction, stopped vehicle, crash, road closure or faulty charger with a couple of taps, and Plug Pilot warns other drivers nearby. Reports clear by themselves within 12 hours, or sooner when drivers say they have gone.
+
+ON THE PHONE ONLY
+Android Auto only shows sat navs installed from Google Play, so this copy runs on the phone screen.
+
+PRIVATE
+No account, no adverts and no tracking. Your saved places stay on your phone.
+
+GOOD TO KNOW
+• Battery planning covers 76 popular electric cars from 24 makers. If yours is missing, pick the closest match and the app learns from your driving.
+• Covers the UK. An internet connection is needed to plan routes and load new areas of the map.
+• Road closures cover motorways and major A roads in England, and need your own free National Highways key, which you add in Settings.
+• Live traffic needs your own TomTom key, also added in Settings.
+• Battery, cost and arrival figures are estimates. Charger status and prices come from the networks and can be out of date.
+• Speed limits and camera locations may be missing or wrong. Always follow road signs.
+
+Plug Pilot is an independent app. It is not made, endorsed or supported by any car maker. Car names are trademarks of their owners.
+
+Map data © OpenStreetMap contributors.
+
+Not open source: all rights reserved, for personal use only.</desc>
+		<license>LicenseRef-Proprietary</license>
+		<categories>Navigation</categories>
+		<category>Navigation</category>
+		<web></web>
+		<source>https://github.com/CopperArch/PlugPilot-SatNav</source>
+		<tracker>https://github.com/CopperArch/PlugPilot-SatNav/issues</tracker>
+		<changelog>https://github.com/CopperArch/PlugPilot-SatNav/releases</changelog>
+		<author>CopperArch</author>
+		<marketversion>1.2.0</marketversion>
+		<marketvercode>120</marketvercode>
+		<package>
+			<version>1.2.0</version>
+			<versioncode>120</versioncode>
+			<apkname>uk.sealnav_120.apk</apkname>
+			<hash type="sha256">273dcda4fa249554ea5739412beddb38ea99618c2b66a365ffdffdfb5167f064</hash>
+			<size>31990873</size>
+			<sdkver>29</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-27</added>
+			<sig>959cb64791c3876715d03ec568b300d4</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_LOCATION,INTERNET,POST_NOTIFICATIONS,androidx.car.app.ACCESS_SURFACE,androidx.car.app.NAVIGATION_TEMPLATES,com.google.android.gms.permission.CAR_FUEL,uk.sealnav.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,x86_64</nativecode>
+			<features>android.hardware.vulkan.version</features>
+		</package>
+	</application>
+</fdroid>

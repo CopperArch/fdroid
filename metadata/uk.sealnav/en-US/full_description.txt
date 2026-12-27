@@ -1,0 +1,42 @@
+Plug Pilot is a sat nav made for driving an electric car in the UK. Enter a destination and it plans the route, chooses where to charge and tells you how long to stay.
+
+CHARGING PLANNED FOR YOU
+• Picks rapid chargers along your route and shows your battery level at each stop
+• Tells you how long to charge, so you don't wait longer than you need to
+• Allows for speed, temperature, wind and hills
+• Learns from your own driving
+• Lets you choose preferred networks and how much battery to keep in reserve
+
+KNOW BEFORE YOU PLUG IN
+Tap a charger to see its plug types and power. Where the network publishes it, you also see how many plugs are free, the price per kWh and the estimated cost to charge your car. Over 6,000 UK rapid charging sites are built in.
+
+CLEAR DIRECTIONS
+• Spoken turn-by-turn directions
+• 3D map with light and dark modes
+• Speed limits and your current speed
+• Speed camera warnings
+• Automatic rerouting if you miss a turn
+• Options to avoid tolls, motorways and ferries
+
+MARK WHAT YOU SEE
+Mark police, a hazard, obstruction, stopped vehicle, crash, road closure or faulty charger with a couple of taps, and Plug Pilot warns other drivers nearby. Reports clear by themselves within 12 hours, or sooner when drivers say they have gone.
+
+ON THE PHONE ONLY
+Android Auto only shows sat navs installed from Google Play, so this copy runs on the phone screen.
+
+PRIVATE
+No account, no adverts and no tracking. Your saved places stay on your phone.
+
+GOOD TO KNOW
+• Battery planning covers 76 popular electric cars from 24 makers. If yours is missing, pick the closest match and the app learns from your driving.
+• Covers the UK. An internet connection is needed to plan routes and load new areas of the map.
+• Road closures cover motorways and major A roads in England, and need your own free National Highways key, which you add in Settings.
+• Live traffic needs your own TomTom key, also added in Settings.
+• Battery, cost and arrival figures are estimates. Charger status and prices come from the networks and can be out of date.
+• Speed limits and camera locations may be missing or wrong. Always follow road signs.
+
+Plug Pilot is an independent app. It is not made, endorsed or supported by any car maker. Car names are trademarks of their owners.
+
+Map data © OpenStreetMap contributors.
+
+Not open source: all rights reserved, for personal use only.
