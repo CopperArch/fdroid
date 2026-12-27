@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798357571000,
+    "timestamp": 1798362063000,
     "version": 20002,
     "name": "CopperArch",
     "icon": "icon.png",
@@ -21,17 +21,17 @@
         "Navigation"
       ],
       "changelog": "https://github.com/CopperArch/PlugPilot-SatNav/releases",
-      "suggestedVersionCode": "130",
+      "suggestedVersionCode": "131",
       "issueTracker": "https://github.com/CopperArch/PlugPilot-SatNav/issues",
       "license": "LicenseRef-Proprietary",
       "name": "Plug Pilot SatNav",
       "sourceCode": "https://github.com/CopperArch/PlugPilot-SatNav",
-      "added": 1798355270000,
+      "added": 1798357571000,
       "packageName": "uk.sealnav",
-      "lastUpdated": 1798357571000,
+      "lastUpdated": 1798362063000,
       "localized": {
         "en-GB": {
-          "description": "Plug Pilot is a sat nav made for driving an electric car in the UK. Enter a destination and it plans the route, chooses where to charge and tells you how long to stay.\n\nCHARGING PLANNED FOR YOU\n\u2022 Picks rapid chargers along your route and shows your battery level at each stop\n\u2022 Tells you how long to charge, so you don't wait longer than you need to\n\u2022 Allows for speed, temperature, wind and hills\n\u2022 Learns from your own driving\n\u2022 Lets you choose preferred networks and how much battery to keep in reserve\n\nKNOW BEFORE YOU PLUG IN\nTap a charger to see its plug types and power. Where the network publishes it, you also see how many plugs are free, the price per kWh and the estimated cost to charge your car. Over 6,000 UK rapid charging sites are built in.\n\nCLEAR DIRECTIONS\n\u2022 Spoken turn-by-turn directions\n\u2022 3D map with light and dark modes\n\u2022 Speed limits and your current speed\n\u2022 Speed camera warnings\n\u2022 Automatic rerouting if you miss a turn\n\u2022 Options to avoid tolls, motorways and ferries\n\nMARK WHAT YOU SEE\nMark police, a hazard, obstruction, stopped vehicle, crash, road closure or faulty charger with a couple of taps, and Plug Pilot warns other drivers nearby. Reports clear by themselves within 12 hours, or sooner when drivers say they have gone.\n\nON THE PHONE ONLY\nAndroid Auto only shows sat navs installed from Google Play, so this copy runs on the phone screen.\n\nPRIVATE\nNo account, no adverts and no tracking. Your saved places stay on your phone.\n\nGOOD TO KNOW\n\u2022 Battery planning covers 76 popular electric cars from 24 makers. If yours is missing, pick the closest match and the app learns from your driving.\n\u2022 Covers the UK. An internet connection is needed to plan routes and load new areas of the map.\n\u2022 Road closures cover motorways and major A roads in England, and need your own free National Highways key, which you add in Settings.\n\u2022 Live traffic needs your own TomTom key, also added in Settings.\n\u2022 Battery, cost and arrival figures are estimates. Charger status and prices come from the networks and can be out of date.\n\u2022 Speed limits and camera locations may be missing or wrong. Always follow road signs.\n\nPlug Pilot is an independent app. It is not made, endorsed or supported by any car maker. Car names are trademarks of their owners.\n\nMap data \u00a9 OpenStreetMap contributors.\n\nNot open source: all rights reserved, for personal use only.",
+          "description": "Plug Pilot is a sat nav for electric cars that plans the whole trip in the UK and Europe: the route, which charging stations to stop at along the way, how long to stay at each one, and when you'll arrive. Enter a destination and your battery level, and it does the rest.\n\nYOUR PLAN SHOWS\n\u2022 Every charging stop on the route, with the network, power and number of plugs\n\u2022 The minutes to charge at each stop, and the battery level when you arrive and leave\n\u2022 Total journey time including charging, arrival time and battery left at the end\n\u2022 Up to three routes to choose from\n\nCHARGING PLANNED FOR YOU\n\u2022 Picks rapid chargers that suit your car, so you don't wait longer than you need to\n\u2022 Tells you which networks to sign up with before you set off, and links to their websites\n\u2022 Allows for speed, temperature, wind and hills\n\u2022 Learns from your own driving\n\u2022 Lets you choose preferred networks and how much battery to keep in reserve\n\nKNOW BEFORE YOU PLUG IN\nTap a charger to see its plug types and power. Where the network publishes it, you also see how many plugs are free, the price per kWh and the estimated cost to charge your car. Over 6,000 rapid charging sites in the UK and over 35,000 in the rest of Europe are built in. Live availability and prices are for the UK only.\n\nCLEAR DIRECTIONS\n\u2022 Spoken turn-by-turn directions\n\u2022 3D map with light and dark modes\n\u2022 Speed limits and your current speed, with or without a route\n\u2022 Miles or kilometres, changing by themselves when you cross a border\n\u2022 Tells you which side to drive on when that changes\n\u2022 Long trips across Europe planned in one go\n\u2022 Speed camera warnings\n\u2022 Automatic rerouting if you miss a turn\n\u2022 Options to avoid tolls, motorways and ferries\n\nMARK WHAT YOU SEE\nMark police, a hazard, obstruction, stopped vehicle, crash, road closure or faulty charger with a couple of taps, and Plug Pilot warns other drivers nearby. Reports clear by themselves within 12 hours, or sooner when drivers say they have gone.\n\nANDROID AUTO\nAndroid Auto normally only shows sat navs installed from Google Play, so this copy runs on the phone screen.\n\nPRIVATE\nNo account, no adverts and no tracking. Your saved places stay on your phone.\n\nGOOD TO KNOW\n\u2022 Battery planning covers 76 popular electric cars from 24 makers. If yours is missing, pick the closest match and the app learns from your driving.\n\u2022 Covers the UK and most of Europe. Speed camera locations are for the UK only. An internet connection is needed to plan routes and load new areas of the map.\n\u2022 Road closures cover motorways and major A roads in England, and need your own free National Highways key, which you add in Settings.\n\u2022 Live traffic needs your own TomTom key, also added in Settings.\n\u2022 Battery, cost and arrival figures are estimates. Charger status and prices come from the networks and can be out of date.\n\u2022 Speed limits and camera locations may be missing or wrong. Always follow road signs.\n\nPlug Pilot is an independent app. It is not made, endorsed or supported by any car maker. Car names are trademarks of their owners.\n\nMap data \u00a9 OpenStreetMap contributors.\n\nNot open source: all rights reserved, for personal use only.",
           "featureGraphic": "featureGraphic_LkpvTrgLwFCrHDgk4nl5FeAZCI3-2A9M1RiXHIL2eXU=.png",
           "icon": "icon_qQYnksvPWyVjor0vcZRDxbykBZ-pWOADUbPuq40rTnQ=.png",
           "name": "Plug Pilot SatNav",
@@ -42,11 +42,11 @@
             "phone-4-night.png",
             "phone-5-reports.png"
           ],
-          "summary": "UK sat nav with smart EV charging stops, charger prices and camera alerts.",
-          "whatsNew": "Rapid chargers across Europe, your country and steering side, kilometres, border messages, and the speed limit without a route."
+          "summary": "Plans electric car routes with charging stops, stop times and arrival battery.",
+          "whatsNew": "Long trips across Europe now plan, such as Leeds to Gdansk. The plan names charging networks to join before you set off, with a button to each one's website. More countries added."
         },
         "en-US": {
-          "description": "Plug Pilot is a sat nav made for driving an electric car in the UK. Enter a destination and it plans the route, chooses where to charge and tells you how long to stay.\n\nCHARGING PLANNED FOR YOU\n\u2022 Picks rapid chargers along your route and shows your battery level at each stop\n\u2022 Tells you how long to charge, so you don't wait longer than you need to\n\u2022 Allows for speed, temperature, wind and hills\n\u2022 Learns from your own driving\n\u2022 Lets you choose preferred networks and how much battery to keep in reserve\n\nKNOW BEFORE YOU PLUG IN\nTap a charger to see its plug types and power. Where the network publishes it, you also see how many plugs are free, the price per kWh and the estimated cost to charge your car. Over 6,000 UK rapid charging sites are built in.\n\nCLEAR DIRECTIONS\n\u2022 Spoken turn-by-turn directions\n\u2022 3D map with light and dark modes\n\u2022 Speed limits and your current speed\n\u2022 Speed camera warnings\n\u2022 Automatic rerouting if you miss a turn\n\u2022 Options to avoid tolls, motorways and ferries\n\nMARK WHAT YOU SEE\nMark police, a hazard, obstruction, stopped vehicle, crash, road closure or faulty charger with a couple of taps, and Plug Pilot warns other drivers nearby. Reports clear by themselves within 12 hours, or sooner when drivers say they have gone.\n\nON THE PHONE ONLY\nAndroid Auto only shows sat navs installed from Google Play, so this copy runs on the phone screen.\n\nPRIVATE\nNo account, no adverts and no tracking. Your saved places stay on your phone.\n\nGOOD TO KNOW\n\u2022 Battery planning covers 76 popular electric cars from 24 makers. If yours is missing, pick the closest match and the app learns from your driving.\n\u2022 Covers the UK. An internet connection is needed to plan routes and load new areas of the map.\n\u2022 Road closures cover motorways and major A roads in England, and need your own free National Highways key, which you add in Settings.\n\u2022 Live traffic needs your own TomTom key, also added in Settings.\n\u2022 Battery, cost and arrival figures are estimates. Charger status and prices come from the networks and can be out of date.\n\u2022 Speed limits and camera locations may be missing or wrong. Always follow road signs.\n\nPlug Pilot is an independent app. It is not made, endorsed or supported by any car maker. Car names are trademarks of their owners.\n\nMap data \u00a9 OpenStreetMap contributors.\n\nNot open source: all rights reserved, for personal use only.",
+          "description": "Plug Pilot is a sat nav for electric cars that plans the whole trip in the UK and Europe: the route, which charging stations to stop at along the way, how long to stay at each one, and when you'll arrive. Enter a destination and your battery level, and it does the rest.\n\nYOUR PLAN SHOWS\n\u2022 Every charging stop on the route, with the network, power and number of plugs\n\u2022 The minutes to charge at each stop, and the battery level when you arrive and leave\n\u2022 Total journey time including charging, arrival time and battery left at the end\n\u2022 Up to three routes to choose from\n\nCHARGING PLANNED FOR YOU\n\u2022 Picks rapid chargers that suit your car, so you don't wait longer than you need to\n\u2022 Tells you which networks to sign up with before you set off, and links to their websites\n\u2022 Allows for speed, temperature, wind and hills\n\u2022 Learns from your own driving\n\u2022 Lets you choose preferred networks and how much battery to keep in reserve\n\nKNOW BEFORE YOU PLUG IN\nTap a charger to see its plug types and power. Where the network publishes it, you also see how many plugs are free, the price per kWh and the estimated cost to charge your car. Over 6,000 rapid charging sites in the UK and over 35,000 in the rest of Europe are built in. Live availability and prices are for the UK only.\n\nCLEAR DIRECTIONS\n\u2022 Spoken turn-by-turn directions\n\u2022 3D map with light and dark modes\n\u2022 Speed limits and your current speed, with or without a route\n\u2022 Miles or kilometres, changing by themselves when you cross a border\n\u2022 Tells you which side to drive on when that changes\n\u2022 Long trips across Europe planned in one go\n\u2022 Speed camera warnings\n\u2022 Automatic rerouting if you miss a turn\n\u2022 Options to avoid tolls, motorways and ferries\n\nMARK WHAT YOU SEE\nMark police, a hazard, obstruction, stopped vehicle, crash, road closure or faulty charger with a couple of taps, and Plug Pilot warns other drivers nearby. Reports clear by themselves within 12 hours, or sooner when drivers say they have gone.\n\nANDROID AUTO\nAndroid Auto normally only shows sat navs installed from Google Play, so this copy runs on the phone screen.\n\nPRIVATE\nNo account, no adverts and no tracking. Your saved places stay on your phone.\n\nGOOD TO KNOW\n\u2022 Battery planning covers 76 popular electric cars from 24 makers. If yours is missing, pick the closest match and the app learns from your driving.\n\u2022 Covers the UK and most of Europe. Speed camera locations are for the UK only. An internet connection is needed to plan routes and load new areas of the map.\n\u2022 Road closures cover motorways and major A roads in England, and need your own free National Highways key, which you add in Settings.\n\u2022 Live traffic needs your own TomTom key, also added in Settings.\n\u2022 Battery, cost and arrival figures are estimates. Charger status and prices come from the networks and can be out of date.\n\u2022 Speed limits and camera locations may be missing or wrong. Always follow road signs.\n\nPlug Pilot is an independent app. It is not made, endorsed or supported by any car maker. Car names are trademarks of their owners.\n\nMap data \u00a9 OpenStreetMap contributors.\n\nNot open source: all rights reserved, for personal use only.",
           "featureGraphic": "featureGraphic_LkpvTrgLwFCrHDgk4nl5FeAZCI3-2A9M1RiXHIL2eXU=.png",
           "icon": "icon_qQYnksvPWyVjor0vcZRDxbykBZ-pWOADUbPuq40rTnQ=.png",
           "name": "Plug Pilot SatNav",
@@ -57,14 +57,85 @@
             "phone-4-night.png",
             "phone-5-reports.png"
           ],
-          "summary": "UK sat nav with smart EV charging stops, charger prices and camera alerts.",
-          "whatsNew": "Rapid chargers across Europe, your country and steering side, kilometres, border messages, and the speed limit without a route."
+          "summary": "Plans electric car routes with charging stops, stop times and arrival battery.",
+          "whatsNew": "Long trips across Europe now plan, such as Leeds to Gdansk. The plan names charging networks to join before you set off, with a button to each one's website. More countries added."
         }
       }
     }
   ],
   "packages": {
     "uk.sealnav": [
+      {
+        "added": 1798362063000,
+        "apkName": "uk.sealnav_131.apk",
+        "features": [
+          "android.hardware.vulkan.version"
+        ],
+        "hash": "88cb6691345b2bf99706ed5cb51555e4764eae65985470d578263c825c9d0569",
+        "hashType": "sha256",
+        "minSdkVersion": 29,
+        "nativecode": [
+          "arm64-v8a",
+          "x86_64"
+        ],
+        "packageName": "uk.sealnav",
+        "sig": "959cb64791c3876715d03ec568b300d4",
+        "signer": "2bf773ac987d2bd6e6dc48e479154cc6472b1a90f3f25aff1570a52096b7dd46",
+        "size": 33187774,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "androidx.car.app.NAVIGATION_TEMPLATES",
+            null
+          ],
+          [
+            "androidx.car.app.ACCESS_SURFACE",
+            null
+          ],
+          [
+            "com.google.android.gms.permission.CAR_FUEL",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "uk.sealnav.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 131,
+        "versionName": "1.3.1"
+      },
       {
         "added": 1798357571000,
         "apkName": "uk.sealnav_130.apk",
@@ -135,77 +206,6 @@
         ],
         "versionCode": 130,
         "versionName": "1.3.0"
-      },
-      {
-        "added": 1798355270000,
-        "apkName": "uk.sealnav_120.apk",
-        "features": [
-          "android.hardware.vulkan.version"
-        ],
-        "hash": "273dcda4fa249554ea5739412beddb38ea99618c2b66a365ffdffdfb5167f064",
-        "hashType": "sha256",
-        "minSdkVersion": 29,
-        "nativecode": [
-          "arm64-v8a",
-          "x86_64"
-        ],
-        "packageName": "uk.sealnav",
-        "sig": "959cb64791c3876715d03ec568b300d4",
-        "signer": "2bf773ac987d2bd6e6dc48e479154cc6472b1a90f3f25aff1570a52096b7dd46",
-        "size": 31990873,
-        "targetSdkVersion": 36,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.ACCESS_FINE_LOCATION",
-            null
-          ],
-          [
-            "android.permission.ACCESS_COARSE_LOCATION",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE_LOCATION",
-            null
-          ],
-          [
-            "android.permission.POST_NOTIFICATIONS",
-            null
-          ],
-          [
-            "androidx.car.app.NAVIGATION_TEMPLATES",
-            null
-          ],
-          [
-            "androidx.car.app.ACCESS_SURFACE",
-            null
-          ],
-          [
-            "com.google.android.gms.permission.CAR_FUEL",
-            null
-          ],
-          [
-            "android.permission.ACCESS_WIFI_STATE",
-            null
-          ],
-          [
-            "uk.sealnav.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ]
-        ],
-        "versionCode": 120,
-        "versionName": "1.2.0"
       }
     ]
   }
