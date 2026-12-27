@@ -14,7 +14,7 @@
       }
     },
     "address": "https://copperarch.github.io/fdroid/repo",
-    "timestamp": 1798355278000,
+    "timestamp": 1798357571000,
     "categories": {
       "Navigation": {
         "name": {
@@ -32,7 +32,7 @@
         ],
         "changelog": "https://github.com/CopperArch/PlugPilot-SatNav/releases",
         "issueTracker": "https://github.com/CopperArch/PlugPilot-SatNav/issues",
-        "lastUpdated": 1798355270000,
+        "lastUpdated": 1798357571000,
         "license": "LicenseRef-Proprietary",
         "sourceCode": "https://github.com/CopperArch/PlugPilot-SatNav",
         "featureGraphic": {
@@ -132,6 +132,74 @@
         "preferredSigner": "2bf773ac987d2bd6e6dc48e479154cc6472b1a90f3f25aff1570a52096b7dd46"
       },
       "versions": {
+        "fc09b038f3838b709bdf56bfb7c16a12a5b8207a475f03aa42510830c9514a62": {
+          "added": 1798357571000,
+          "file": {
+            "name": "/uk.sealnav_130.apk",
+            "sha256": "fc09b038f3838b709bdf56bfb7c16a12a5b8207a475f03aa42510830c9514a62",
+            "size": 33150373
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "x86_64"
+            ],
+            "versionName": "1.3.0",
+            "versionCode": 130,
+            "features": [
+              {
+                "name": "android.hardware.vulkan.version"
+              }
+            ],
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "2bf773ac987d2bd6e6dc48e479154cc6472b1a90f3f25aff1570a52096b7dd46"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "androidx.car.app.NAVIGATION_TEMPLATES"
+              },
+              {
+                "name": "androidx.car.app.ACCESS_SURFACE"
+              },
+              {
+                "name": "com.google.android.gms.permission.CAR_FUEL"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "uk.sealnav.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "273dcda4fa249554ea5739412beddb38ea99618c2b66a365ffdffdfb5167f064": {
           "added": 1798355270000,
           "file": {
